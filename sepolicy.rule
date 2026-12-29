@@ -1,0 +1,6 @@
+# MicShare (concurrent mic) SELinux policy.
+# The inline hook patches audioserver's own .text (writable+executable) and needs an
+# anonymous RWX page for the trampoline:
+allow audioserver audioserver process execmem
+allow audioserver system_file file execmod
+allow audioserver system_lib_file file execmod

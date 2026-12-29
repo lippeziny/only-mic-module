@@ -1,0 +1,6 @@
+id=micshare
+name=MicShare (concurrent mic)
+version=v1.0
+versionCode=1
+author=ANON
+description=Permite que dois apps captem o microfone ao mesmo tempo (Android 10+). Payload mic-share derivado do COPG (Apache-2.0).

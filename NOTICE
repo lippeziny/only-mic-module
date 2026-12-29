@@ -1,0 +1,13 @@
+MicShare bundles the unmodified "mic-share" payload from COPG v7.5.1
+(https://github.com/AlirezaParsi/COPG), licensed under the Apache License 2.0.
+Copyright AlirezaParsi and COPG contributors.
+
+Copied files (from the COPG v7.5.1 release, micshare/):
+
+  payload/libmicshare_arm64.so   SHA-256 19f28a0ad50225640f9d46311f5bbf5cd11aaf4148ac0d2976ea6663266d59a2
+  payload/libmicshare_armv7.so   SHA-256 c8d1caa1a98f563d056b35fb024c7c7d79d6618e086b3adfe622ecab92fd5223
+  payload/mapinject_arm64        SHA-256 c06fddbbbf66bfa5d4e381bf26071f65c987f8c04a1f52cdd3fa7aef787b9239
+  payload/mapinject_armv7        SHA-256 647649d8df972c881556e1e3d5d505287616d410147c2fa8c4b911249d73fb73
+
+The MicShare module scripts and documentation are original work, also released
+under the Apache License 2.0 (see LICENSE).
